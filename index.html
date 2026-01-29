@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="fs-5 fw-bold" style="color: #2c3e50">Portfolio</div>
+          <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <img src="pfp.jpg" alt="Profile" class="profile-pic" />
+        <h1>Mayur Jogade</h1>
+        <p class="subtitle">Full Stack Developer & Creative Designer</p>
+        <p>
+          Building eye pleasing, functional web solutions that solve real
+          problems. Passionate about clean code, minimalist design, aesthetics
+          and creating meaningful digital products.
+        </p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I'm a full-stack developer with a passion for creating elegant
+          solutions to complex problems. I specialize in front-end technologies
+          and user experience design.
+        </p>
+        <p>
+          My journey started with a curiosity about how things work, which led
+          me to explore programming, design, and everything in between. I
+          believe the best products come from the intersection of great design
+          and solid engineering.
+        </p>
+        <p>
+          When I'm not coding, you can find me exploring new design trends,
+          sleeping, or enjoying the outdoors.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <h2>My Skills</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-item">
+              <i class="fas fa-code"></i>
+              <h3>Frontend Development</h3>
+              <p>React,CSS, responsive design, and modern web standards.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-item">
+              <i class="fas fa-server"></i>
+              <h3>Backend Development</h3>
+              <p>Node.js, express.js, databases, RESTful APIs.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-item">
+              <i class="fas fa-palette"></i>
+              <h3>UI/UX Design</h3>
+              <p>Figma, Framer, user research, prototyping.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-item">
+              <i class="fas fa-lightbulb"></i>
+              <h3>Problem Solving</h3>
+              <p>
+                Analytical thinking, debugging, optimization, and continuous
+                learning.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card">
+              <div class="project-image">
+                <i class="bi bi-chat-left-dots"></i>
+              </div>
+              <div class="project-content">
+                <h3>Anonymous Feedback Box</h3>
+                <p>
+                  A secure platform that allows users to submit feedback
+                  anonymously, helping teams and institutions collect honest
+                  opinions.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Node.js</span>
+                  <span class="tag">Express</span>
+                  <span class="tag">MongoDB</span>
+                  <span class="tag">Figma</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card">
+              <div class="project-image">
+                <i class="bi bi-link-45deg"></i>
+              </div>
+              <div class="project-content">
+                <h3>URL Shortener & Analytics</h3>
+                <p>
+                  A lightweight web app to create short links and track clicks
+                  with basic analytics like visit count and timestamps.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Node.js</span>
+                  <span class="tag">Express</span>
+                  <span class="tag">MongoDB</span>
+                  <span class="tag">REST API</span>
+                  <span class="tag">Figma</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card">
+              <div class="project-image">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <div class="project-content">
+                <h3>React Admin Dashboard</h3>
+                <p>
+                  An interactive dashboard for visualizing data with charts,
+                  tables, and real-time stats for better decision-making.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Node.js</span>
+                  <span class="tag">Express</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">Figma</span>
+                  <span class="tag">Framer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+      <div class="container">
+        <h2>Experience</h2>
+
+        <div class="exp-item">
+          <h3>Web Development Intern</h3>
+          <span class="exp-org">Oasis Infobyte (Remote)</span>
+          <span class="exp-date">May 2025 – June 2025</span>
+          <ul>
+            <li>
+              Completed Level 2 internship tasks including Sign-Up and Login
+              pages.
+            </li>
+            <li>
+              Practiced UI/UX principles, form validation, and DOM manipulation.
+            </li>
+            <li>Delivered real-world web solutions independently.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <h3>Design Team Member</h3>
+          <span class="exp-org">ACM Student Chapter</span>
+          <span class="exp-date">Sept 2024 – Present</span>
+          <ul>
+            <li>
+              Designed posters, banners, and social media creatives for
+              technical events.
+            </li>
+            <li>
+              Collaborated with web and content teams for consistent branding.
+            </li>
+            <li>Created promotional graphics using Figma and Canva.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements" id="achievements">
+      <div class="container">
+        <h2>Achievements</h2>
+
+        <div class="ach-item">
+          <h3>UI/UX Design Competition</h3>
+          <p>
+            Secured <strong>2nd Runner-Up</strong> position in a college-level
+            UI/UX design event using Figma.
+          </p>
+        </div>
+
+        <div class="ach-item">
+          <h3>BlueBit Hackathon (National Level)</h3>
+          <p>
+            Selected as a <strong>Grand Finalist</strong> among top teams in a
+            nationwide software development competition.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Let's Work Together</h2>
+        <p>
+          I'm always open to build new connections, explore opportunities and
+          build interesting projects. Feel free to reach out!
+        </p>
+        <a href="mailto:hello@example.com" class="btn btn-primary"
+          >Send Me an Email</a
+        >
+
+        <div class="social-links">
+          <a
+            href="https://github.com/0001-m"
+            class="social-link"
+            title="GitHub"
+          >
+            <i class="fab fa-github"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/mayur-jogade-a42b292b7/"
+            class="social-link"
+            title="LinkedIn"
+          >
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a
+            href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox"
+            class="social-link"
+            title="Email"
+          >
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2026 Mayur Jogade. All rights reserved.</p>
+        <p>
+          <a href="#privacy">Privacy Policy</a> •
+          <a href="#terms">Terms of Service</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Removed all JavaScript - pure HTML and CSS only -->
+  </body>
+</html>
